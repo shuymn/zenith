@@ -2,8 +2,8 @@ packages:
   - packages/*
 
 catalog:
-  "@cloudflare/vitest-plugin": 1.9.2
-  "@cloudflare/workers-types": 5.20261127.1
+  "@cloudflare/vitest-plugin": 1.10.0
+  "@cloudflare/workers-types": 5.20261128.1
   "@noble/curves": 2.4.0
   "@noble/hashes": 2.4.0
   fast-check: 4.11.0
@@ -12,7 +12,7 @@ catalog:
   typescript: 7.0.2
   valibot: 1.5.0
   vitest: 5.1.2
-  wrangler: 4.168.0
+  wrangler: 4.169.0
 
 # Wait three days (in minutes), matching the minimumReleaseAge of the shared Renovate preset.
 minimumReleaseAge: 4320
