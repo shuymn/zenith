@@ -1,8 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>shuymn/github-actions#main"],
-  "separateMultipleMinor": false,
-  "separateMinorPatch": false,
   "packageRules": [
     {
       "description": "Group non-major updates of the development tools into one automerged PR; runtime dependencies (list them here when added) and Node.js keep their own PRs",
