@@ -54,21 +54,21 @@ url_api = "https://api.github.com/repos/suzuki-shunsuke/ghalint/releases/assets/
 provenance = "cosign"
 
 [[tools."github:fiatjaf/nak"]]
-version = "0.22.3"
+version = "0.23.0"
 backend = "github:fiatjaf/nak"
 specifiers = ["0"]
 
 [tools."github:fiatjaf/nak"."platforms.linux-x64"]
-checksum = "sha256:2eb9a16f86c865275983459b2c705d22d5dfbcf527026a279449cbf204d164fe"
+checksum = "sha256:4ed5491b00c7f10cf590c599f5b2295e72cdbfefa167a6be7ca4a0b88b359ffe"
 checksum_source = "mise-versions"
-url = "https://github.com/fiatjaf/nak/releases/download/v0.22.3/nak-v0.22.3-linux-amd64"
-url_api = "https://api.github.com/repos/fiatjaf/nak/releases/assets/721551076"
+url = "https://github.com/fiatjaf/nak/releases/download/v0.23.0/nak-v0.23.0-linux-amd64"
+url_api = "https://api.github.com/repos/fiatjaf/nak/releases/assets/886950062"
 
 [tools."github:fiatjaf/nak"."platforms.macos-arm64"]
-checksum = "sha256:76f3dac8a2967aa756312674d69c0edfff6380ac4328ea5e5c36ba45f1ed3e1f"
+checksum = "sha256:3b8391d1a9d3d22c4c2d6793c256da8960f90aa7d25f38ae01408fe540df3529"
 checksum_source = "mise-versions"
-url = "https://github.com/fiatjaf/nak/releases/download/v0.22.3/nak-v0.22.3-darwin-arm64"
-url_api = "https://api.github.com/repos/fiatjaf/nak/releases/assets/721551339"
+url = "https://github.com/fiatjaf/nak/releases/download/v0.23.0/nak-v0.23.0-darwin-arm64"
+url_api = "https://api.github.com/repos/fiatjaf/nak/releases/assets/886951589"
 
 [[tools.node]]
 version = "24.24.0"
