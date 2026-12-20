@@ -10,8 +10,8 @@ catalogs:
       specifier: 1.12.1
       version: 1.12.1
     '@cloudflare/workers-types':
-      specifier: 5.20261214.1
-      version: 5.20261214.1
+      specifier: 5.20261216.1
+      version: 5.20261216.1
     '@noble/curves':
       specifier: 2.5.0
       version: 2.5.0
@@ -19,8 +19,8 @@ catalogs:
       specifier: 2.5.0
       version: 2.5.0
     fast-check:
-      specifier: 4.11.0
-      version: 4.11.0
+      specifier: 4.11.1
+      version: 4.11.1
     jsonc-parser:
       specifier: 3.3.1
       version: 3.3.1
@@ -74,7 +74,7 @@ importers:
     devDependencies:
       fast-check:
         specifier: 'catalog:'
-        version: 4.11.0
+        version: 4.11.1
       nostr-tools:
         specifier: 'catalog:'
         version: 2.26.1(typescript@7.0.2)
@@ -99,7 +99,7 @@ importers:
         version: 1.12.1(vitest@5.1.2(vite@8.3.4(esbuild@0.28.2)(jiti@2.6.1)))
       '@cloudflare/workers-types':
         specifier: 'catalog:'
-        version: 5.20261214.1
+        version: 5.20261216.1
       '@noble/curves':
         specifier: 'catalog:'
         version: 2.5.0
@@ -108,7 +108,7 @@ importers:
         version: 2.5.0
       fast-check:
         specifier: 'catalog:'
-        version: 4.11.0
+        version: 4.11.1
       jsonc-parser:
         specifier: 'catalog:'
         version: 3.3.1
@@ -183,8 +183,8 @@ packages:
   '@cloudflare/workers-types@5.20261210.1':
     resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
 
-  '@cloudflare/workers-types@5.20261214.1':
-    resolution: {integrity: sha512-31ZwUWHenjsDI5VVOqv3BGbgHbxw6GKOLrE9udoIhUAIOFbC9dbnt+zFc+nqtDGWd7hDV8xGu0ZJTCc05GEpSA==}
+  '@cloudflare/workers-types@5.20261216.1':
+    resolution: {integrity: sha512-/mL94z0tfDmCqzcRegW8hJ/O8R8qMXXcTISmmmbWWVg7+t3m9O7s4h9o+NeIES5ZQH1i7C/rx6jg4Z4W5AgATw==}
 
   '@cloudflare/workers-utils@0.66.0':
     resolution: {integrity: sha512-2klezv/NMCoPS1wwHNhBFigKkp/ChoYrUIYZZrcZl4nvfTYIBmlkzTWuCeKYjgpdhJ9+Rc9S93Zk1ikqN2BRwg==}
@@ -1368,8 +1368,8 @@ packages:
     resolution: {integrity: sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A/HXYWQO65CSD2u3MczUJSuwXKFIxlGsgBQizV9q5J9NHj4VG0n+pA==}
     engines: {node: '>=12.0.0'}
 
-  fast-check@4.11.0:
-    resolution: {integrity: sha512-V4Uc238rhQOdQlc+Gz7JG6SGBtrWnWL8d/6RyiBeCMcNKMhF6DZ0KkAVHJSyNV5r4lA0PmIpZ6iRpTVoz4qjoA==}
+  fast-check@4.11.1:
+    resolution: {integrity: sha512-Kj5b8mS4aSm19XLX0jMewF+uixh57G8Uw2kE5vhjXETUuJzAQ6r3j3c3intUplKjbw4q8nq9UkBHeSHw4gw5tA==}
     engines: {node: '>=12.17.0'}
 
   fast-deep-equal@3.1.3:
@@ -2039,7 +2039,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261210.1': {}
 
-  '@cloudflare/workers-types@5.20261214.1': {}
+  '@cloudflare/workers-types@5.20261216.1': {}
 
   '@cloudflare/workers-utils@0.66.0(vitest@5.1.2(vite@8.3.4(esbuild@0.28.2)(jiti@2.6.1)))':
     dependencies:
@@ -2871,7 +2871,7 @@ snapshots:
 
   expect-type@1.4.0: {}
 
-  fast-check@4.11.0:
+  fast-check@4.11.1:
     dependencies:
       pure-rand: 8.4.2
 
